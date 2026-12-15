@@ -22,6 +22,7 @@
 		<assets>
 			<icon>resources/icon.png</icon>
 		</assets>
+		<summary lang="ca_ES">Mac II (minivmac)</summary>
 		<summary lang="cs_CZ">Mac II (minivmac)</summary>
 		<summary lang="da_DK">Mac II (minivmac)</summary>
 		<summary lang="en_GB">Mac II (minivmac)</summary>
@@ -31,6 +32,7 @@
 		<summary lang="ru_RU">Mac II (minivmac)</summary>
 		<summary lang="sv_SE">Mac II (minivmac)</summary>
 		<summary lang="zh_CN">Mac II (minivmac)</summary>
+		<description lang="ca_ES">Mini vMac és un emulador del Macintosh Plus, un ordinador que Apple va vendre del 1984 al 1996.</description>
 		<description lang="cs_CZ">Mini vMac je emulátor počítače Macintosh Plus, který společnost Apple prodávala v letech 1984 až 1996.</description>
 		<description lang="da_DK">Mini vMac er en emulator til Macintosh Plus, en computer solgt af Apple fra 1984 til 1996.</description>
 		<description lang="en_GB">Mini vMac is an emulator for the Macintosh Plus, a computer sold by Apple from 1984 to 1996.</description>
